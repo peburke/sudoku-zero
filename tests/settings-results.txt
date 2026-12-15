@@ -1,0 +1,1 @@
+PASS: theme switching, saved preferences, three flashes verified from video, wrong cell cleared, auto selection and entry, auto off, nine-of-nine disabled and undo re-enables. Android 16.1 emulator.

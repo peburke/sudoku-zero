@@ -1,0 +1,23 @@
+Sudoku Zero Privacy Policy
+
+Effective date: December 15, 2026
+
+Peter Burke develops Sudoku Zero for Android. This policy applies to the game.
+
+Information and local storage
+
+Sudoku Zero does not collect, transmit, sell or share personal information. It has no accounts, advertising, analytics or tracking SDKs and does not require internet access.
+
+The app stores your current puzzle, pencil notes, elapsed time, hint count, completion statistics and theme/entry preferences in private storage on your device. App backup and device transfer are disabled for this data. You can delete the data by clearing the app's storage in Android settings or uninstalling the app.
+
+Children
+
+The app does not collect personal information from anyone, including children.
+
+Changes
+
+If the app's data practices change, this policy will be updated before those changes take effect.
+
+Contact
+
+For privacy questions, contact Peter Burke using the support email in the App support section of the Sudoku Zero listing on Google Play.

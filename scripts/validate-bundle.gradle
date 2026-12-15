@@ -1,0 +1,14 @@
+allprojects {
+    plugins.withId('com.android.application') {
+        tasks.register('printPlayPackage', JavaExec) {
+            classpath = files(plugins.getPlugin('com.android.application').class.classLoader.URLs)
+            mainClass = 'com.android.tools.build.bundletool.BundleToolMain'
+            args 'dump', 'manifest', '--bundle=' + rootProject.file('play-release/SudokuZero.aab').absolutePath, '--xpath=/manifest/@package'
+        }
+        tasks.register('validatePlayBundle', JavaExec) {
+            classpath = files(plugins.getPlugin('com.android.application').class.classLoader.URLs)
+            mainClass = 'com.android.tools.build.bundletool.BundleToolMain'
+            args 'validate', '--bundle=' + rootProject.file('play-release/SudokuZero.aab').absolutePath
+        }
+    }
+}

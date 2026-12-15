@@ -1,0 +1,1 @@
+PASS: Cold launch; notes entry; undo note; duplicate highlighting; undo value; notes survive force-stop/relaunch; hint reveal; persisted hint count and value. Android 16.1 emulator.
